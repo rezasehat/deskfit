@@ -486,3 +486,4 @@ types/
 - Add richer food search backed directly by Neon reference data
 - Add Capacitor packaging flow for APK wrapping
 - Add exported reports and coach attachment flows on top of the existing storage provider
+# deskfit
