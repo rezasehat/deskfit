@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1774981423676,
+      "tag": "0000_great_molecule_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1774983076511,
+      "tag": "0001_chunky_phantom_reporter",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1774985722928,
+      "tag": "0002_dapper_blazing_skull",
+      "breakpoints": true
+    }
+  ]
+}

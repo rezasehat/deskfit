@@ -1,0 +1,57 @@
+import type { OnboardingDraft } from "@/types";
+
+export function createBlankOnboardingDraft(name = ""): OnboardingDraft {
+  return {
+    name,
+    age: 30,
+    sex: "pria",
+    heightCm: 170,
+    weightKg: 78,
+    waistCm: 92,
+    goal: "mulai-aktif",
+    sittingHours: 8,
+    workType: "remote",
+    wakeTime: "06:00",
+    sleepTime: "22:30",
+    stressLevel: 3,
+    stepsAverage: 3000,
+    healthFlags: {
+      kneePain: false,
+      backPain: false,
+      hypertension: false,
+      diabetes: false,
+      heartHistory: false,
+      shortnessOfBreath: false,
+      chestPain: false,
+      dizzinessOrFainting: false,
+      doctorRestriction: false,
+      pregnancy: false,
+    },
+    readiness: {
+      walkMinutes: 10,
+      chairStandWithoutHands: true,
+      wallPushUp: true,
+      exerciseExperience: "never",
+      mobilityDifficulty: false,
+    },
+    equipment: ["no-equipment", "home-workout"],
+    eatingPattern: {
+      mealsPerDay: 3,
+      contexts: ["Rumah", "Kantor"],
+      challenges: ["Ngemil"],
+      dietaryStyle: "bebas",
+      waterIntakeLiters: 1.8,
+    },
+    fastingPreference: "none",
+    reminders: {
+      standUpReminder: true,
+      drinkWaterReminder: true,
+      mealReminder: true,
+      workoutReminder: true,
+      sleepReminder: false,
+      weeklyCheckInReminder: true,
+      preferredBlocks: ["09:00-12:00", "15:00-18:00"],
+    },
+    disclaimerAccepted: true,
+  };
+}
